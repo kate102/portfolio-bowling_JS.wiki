@@ -23,3 +23,6 @@ Frame.prototype.enterScore = function(score){
 ## Variables
 - static typing is not necessary but its good practice to make all attributes private and show this by starting with `_`
 
+## Linting
+- install eslint (you may need to install nodejs as well)
+- run using `eslint src/*`
