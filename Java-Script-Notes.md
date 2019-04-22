@@ -1,8 +1,8 @@
-# Brackets 
+## Brackets 
 - very important! 
 - All function calls have brackets
 
-# Functions
+## Functions
 - everything is a function, there are no classes
 - attributes have to reference `this.` when defined
 function Bowling() {
@@ -10,6 +10,12 @@ function Bowling() {
     this._frames = [];
     this._totalScore = 0
 }
+- after the first 'class' . definition function all others are prototypes
+Frame.prototype.enterScore = function(score){
 
+## Testing
+- run `open SpecRunner.html`
 
+## Variables
+- static typing is not necessary but its good practice to make all attributes private and show this by starting with `_`
 
