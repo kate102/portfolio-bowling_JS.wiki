@@ -1,6 +1,7 @@
 ## Brackets 
 - very important! 
 - All function calls have brackets
+- if statements need brackets
 
 ## Functions
 - everything is a function, there are no classes
@@ -25,4 +26,5 @@ Frame.prototype.enterScore = function(score){
 
 ## Linting
 - install eslint (you may need to install nodejs as well)
+- change the config file to ... 
 - run using `eslint src/*`
