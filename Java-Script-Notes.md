@@ -16,6 +16,10 @@ Frame.prototype.enterScore = function(score){
 ## Testing
 - run `open SpecRunner.html`
 
+## Debugging
+- with Jasmine you can inspect the browser 
+- console.log() will enable you to print variables
+
 ## Variables
 - static typing is not necessary but its good practice to make all attributes private and show this by starting with `_`
 
